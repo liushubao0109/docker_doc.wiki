@@ -6,6 +6,25 @@
 我们使用命令行来启动Docker的守护进程。Docker是如何通过守护进程来应用容器的，想了解其原理，你需要阅读[dockerd](dockerd)命令参考章节。
 
 ##Docker管理命令
-
-command|desc
-----+----------
+<table border=”1″ cellspacing=”0″ cellpadding=”2″ bordercolor=”#009900″>
+<tr>
+<td>命令名</td>
+<td>描述</td>
+</tr>
+<tr>
+<td>[dockerd](dockerd)</td>
+<td>启动Docker守护进程</td>
+</tr>
+<tr>
+<td>[info](info)</td>
+<td>查看Docker系统信息</td>
+</tr>
+<tr>
+<td>[inspect](inspect)</td>
+<td>返回容器或镜像的基础信息</td>
+</tr>
+<tr>
+<td>[version](version)</td>
+<td>显示Docker版本信息</td>
+</tr>
+<table>
